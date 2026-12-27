@@ -1,0 +1,15 @@
+---
+title: "Coral Bom Jesus - Araras/SP"
+format:
+  html:
+    toc: false
+---
+
+::: {.centerText}
+
+## [Missa atual](missa/missa-atual.qmd)
+
+## [Repertório](repertorio/repertorio.qmd)
+
+:::
+

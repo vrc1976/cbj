@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+  preview: 
+    port: 4321
+  
+ 
+website:
+  title: "Coral Bom Jesus - Araras/SP"
+  page-footer:
+    "Coral 2027"
+
+
+format:
+  html:
+    lang: pt
+    page-layout: full
+    theme:
+      light: [flatly, light_mode.scss]
+      dark: [darkly, dark_mode.scss]
+    css: 
+       - styles.css
+    toc: true
+
+
+
