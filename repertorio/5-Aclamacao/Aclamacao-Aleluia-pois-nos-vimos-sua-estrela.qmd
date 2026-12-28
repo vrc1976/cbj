@@ -1,0 +1,31 @@
+---
+title: "Aleluia! Pois Nós Vimos Sua Estrela"
+tom-base: A
+tom-sonoro: A
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+Ale[A]luia, a[Bm]lelu[C#m]ia
+Ale[D]luia, a[E]lelu[A]ia
+Ale[Bm]luia, a[E]lelu[A]ia! 
+
+Pois nós vimos sua es[Em7]trela
+A bri[A7]lhar no Ori[D]ente
+E assim [F#m]vimos ado[C#m7]rar
+O Sen[Bm]hor de [E7]toda [A]gente
+
+Pois abriram-se os [Em7]céus
+E a [A7]voz do Pai se ou[D]viu:
+"Eis meu [F#m]Filho muito a[C#m7]mado!"
+Profe[Bm]cia [E7]se ab[A]riu
+```

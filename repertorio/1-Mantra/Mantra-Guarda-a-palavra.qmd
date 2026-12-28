@@ -1,0 +1,24 @@
+---
+title: "Fala que teu servo escuta"
+tom-base: C
+tom-sonoro: C
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​
+[C]​Guarda a Pa[Dm]la----v[G]ra, g[C]uarda-a no [Gm]co---[C7]ra---[F]ção  [A7]     
+[Dm]​Que ela [G7]entre em sua [Em]al----[Am]ma
+[D7]​E penetre os senti[Dm]men[G7]tos
+​[C]Busca, noite e [Dm]di---[G7]a,     [C]a luz, o a[Gm]mor [C7]de [F]Deus!  [A7]       
+​[Dm]Se guar[E7]dares a pa[Am]la----[Fm]vra, [C]ela te [F]guarda[C]rá!
+```

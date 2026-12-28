@@ -1,0 +1,44 @@
+---
+title: "Salmo 71 (72) — As nações de toda a terra hão de adorar-vos, ó Senhor!"
+tom-base: F
+tom-sonoro: F
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+As na[F]ções de toda a  [C]terra,
+hão de ador[C7]-vos, ó Sen[F]hor!
+
+
+Dai ao [Dm]Rei vossos poderes, Senhor [Gm]Deus
+Vossa jus[C7]tiça ao descendente da rea[F]leza!
+Com jus[F7]tiça ele geverne o vosso [Bb]povo
+Com equi[C7]dade ele julgue os vossos [F]pobres
+
+Nos seus [Dm]dias a justiça flori[Gm]rá
+E grande [C7]paz, até que a Lua perca o [F]brilho!
+De mar a [F7]mar estenderá o seu do[Bb]mínio
+E desde o [C7]rio até os confins de toda a [F]terra!
+
+Os reis de [Dm]társis e das ilhas hão de [Gm]vir
+E ofere[C7]cer-lhes seus presentes e seus [F]dons
+E tam[Dm]bém os reis de seba e de sa[Gm]bá
+Hão de tra[C7]zer-lhe oferendas e tri[F]butos
+Os [F7]reis de toda a terra hão de ado[Bb]rá-lo
+E [C7]todas as nações hão de ser[F]vi-lo
+
+
+Liberta[Dm]rá o indigente que su[Gm]plica
+E o [C7]pobre ao qual ninguém quer aju[F]dar
+Terá [F7]pena do indigente e do infe[Bb]liz
+E a [C7]vida dos humildes salva[F]rá
+```

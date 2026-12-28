@@ -1,0 +1,49 @@
+---
+title: "Glória oficial da liturgia"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​[E]Glória a Deus nas al[B7]turas/ [F#m]Glória a [B7]Deus nas al[E]turas/
+
+[E7]​Glória a Deus nas al[A]turas/ E paz na terra aos [E]homens por [B7]Ele a[E]mados.
+
+                   
+​Senhor Deus, Rei dos [B7]céus, Deus Pai todo pode[F#m]roso/
+
+[B7]​Nós vos lou[E]vamos/ nós vos bendizemos/
+
+​Nos vos adoramos/ Nós [E7]vos glorifi[A]camos/
+
+​Nós vos damos [E]graças por [B7]vossa imensa [E]glória.
+
+
+​Senhor Jesus Cristo, Filho Uni[B7]gênito, Senhor Deus
+
+​Cor[F#m]deiro de [B7]Deus/ Filho de Deus [E]Pai
+
+​Vós que tirais o pe[B7]cado do [E]mundo/Tende pie[F#7]dade de [B]nós
+
+[E]​Vós que tirais o pe[B]cado do [E]mundo/ Acolhei a [B7]nossa súpli[E]ca
+
+​Vós que es[A]tais à di[E]reita do [B7]Pai/ Tende pie[E]dade de nós.
+
+​Só vós sois o [B7]Santo, só vós o Sen[E]hor
+
+​Só vós o Al[B7]tíssimo Jeeeesus Cr[E]isto
+
+​Com o Espírito [A]Santo, na g[A]lória de Deus P[E]ai. 
+
+[B7]Aaaaaaaaaam[E]ém!
+```

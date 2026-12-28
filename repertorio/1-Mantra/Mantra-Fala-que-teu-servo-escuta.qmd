@@ -1,0 +1,23 @@
+---
+title: "Fala que teu servo escuta"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​[E]Fala[A], que teu servo es[E]cuta.  [A]     
+[E]​Fala-me senhor,   [A]     
+​Que teu servo es[E]cuta!  [A]      
+[E]​Fala-me senhor,  [A]      
+​Que teu servo es[E]cuta!   [A]        [E]    
+```

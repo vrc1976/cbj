@@ -1,0 +1,29 @@
+---
+title: "Totus Tuus Maria"
+tom-base: Em
+tom-sonoro: Em
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[Em]To - tus     [Bm]Tu - us   Ma - [C]ri --[D]-- [G]a!
+
+[Em]Gra - ti - a [Bm]plena, 
+
+[A]Do - mi - nus [C]te - [D]cum!
+
+[G]To - tus      [D]tu - us,  
+
+[A#]o - ra pro no - [F]bis, Ma - [Am]ri --- [D]a,
+
+Ma - [Am]ri ---- [D]a.
+```

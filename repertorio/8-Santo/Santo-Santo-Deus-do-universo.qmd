@@ -1,0 +1,33 @@
+---
+title: "Santo, Deus do Universo"
+tom-base: C
+tom-sonoro: C
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[C]​Santo, santo, [Am]santo, [F]Senhor Deus do uni[G]verso!
+
+​O [C]céu e a terra pro[Am]clamam a [F]vossa gló[G]ria!
+
+​Ho[C]sana nas al[F]tu----[C]ras! Ho[F]sa----[G]na!
+
+​Ho[C]sana nas al[F]tu----[C]ras! Ho[F]sa----[G]na!
+
+​Ben[C]dito é aquele que [Am]vem, em [F]nome do Sen[G]hor!
+​    
+​Ben[C]dito é aquele que [Am]vem, em [F]nome do Sen[G]hor!
+
+​​Ho[C]sana nas al[F]tu----[C]ras! Ho[F]sa----[G]na!
+
+​Ho[C]sana nas al[F]tu----[C]ras! Ho[F]sa----[G]na!
+```

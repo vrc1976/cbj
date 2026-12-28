@@ -1,0 +1,38 @@
+---
+title: "Vimos sua estrela"
+tom-base: Em
+tom-sonoro: Em
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+
+[Em]Vimos sua estrela [A]...no Ori[Em]ente
+[A]...E assim vimos ado[Em]rar [A]...o Rei da [Em]gente
+
+Onde foi que nas[A]ceu
+O [Bm]rei dos jud[Em]eus?
+Em Belém da Jud[A]éia
+Con[Bm]forme diz Mi[Em]quéias
+
+
+No lugar da es[A]trebaria
+Se de[Bm]teve a es[Em]trela guia
+Encontraram com ale[A]gria
+O Me[Bm]nino com Ma[Em]ria
+
+
+E abrindo os seus te[A]souros
+Deram in[B7]censo, mi[Em]rra e ouro
+Glória ao Pai e ao Me[A]nino
+E ao [B7]Espírito Di[Em]vino
+```

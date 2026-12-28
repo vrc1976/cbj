@@ -1,0 +1,52 @@
+---
+title: "Ouro, Incenso e Mirra"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​[E]São três Reis que chegam lá do oriente
+
+​Para ver um [B7]Rei que acaba de nas[E]cer
+
+​Dizem que um é branco
+
+​O outro, cor de jambo
+
+​O outro Rei é [B7]negro e que vieram [E]ver
+
+
+​O novo [B7]Rei que nas[E]ceu
+
+​Igual es[B7]trela no [E]céu
+​
+O novo [B7]Rei que nas[E]ceu
+
+​Igual es[B7]trela no [E]céu
+```
+
+# Refrão
+
+```{.chordpro}  
+​E trazem [B7]ouro, incenso e m[E]irra
+
+​Pra feste[B7]jar o novo [E]Rei
+
+​Que tem po[G#]der e majes[A]tade
+
+​Que vem do céu, que é de D[E]eus
+
+​Que vai so[B7]frer, que vai mor[E]rer
+
+​E que nos [B7]liberta[E]rá
+```

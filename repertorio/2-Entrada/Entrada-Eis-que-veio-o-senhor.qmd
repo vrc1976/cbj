@@ -1,0 +1,38 @@
+---
+title: "Eis que veio o Senhor dos senhores"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+
+# Refrão
+```{.chordpro}                   
+Eis que [D]veio o Senhor dos se[G]nhores
+Em suas [A]mãos, o poder e a rea[D]leza
+Eis que veio o Se[D7]nhor dos se[G]nhores
+Em suas [A]mãos, o poder e a rea[D]leza
+```
+
+# Estrofe
+```{.chordpro}  
+Dai ao rei vossos po[Bm]deres, Senhor [Em]Deus
+Vossa jus[A]tiça ao descendente da rea[D]leza!
+Com justiça ele go[Bm]verne o vosso [Em]povo
+Com equi[A]dade ele julgue os vossos [D]pobres
+```
+
+# Final
+```{.chordpro} 
+Glória ao [D]Pai e ao Filho e ao Santo Es[G]pírito
+Como [A]era no princípio, agora e [D]sempre
+```

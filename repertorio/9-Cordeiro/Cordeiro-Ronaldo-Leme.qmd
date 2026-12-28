@@ -1,0 +1,31 @@
+---
+title: "Cordeiro"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+Cor[E]deiro de Deus que tirais o pecado do mun[A]do
+
+[B7]tende piedade
+
+Cor[E]deiro de Deus que tirais o pecado do mun[A]do
+
+[B7]tende pieda[Co]de
+
+Cor[C#m]deiro de Deus que tirais [G#m]o pecado do mun[A]do
+
+[B].....Dai-nos a [E]paz, [B]....dai-nos a vossa p[A]az.
+
+[B].....Dai-nos a [E]vossa [B/D#]paz, dai-nos a vossa p[A]az.       [E]         
+```

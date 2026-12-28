@@ -1,0 +1,37 @@
+---
+title: "template"
+tom-base: C
+tom-sonoro: G
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{python}
+#| echo: false
+
+# • 7ª: Dó (C2) — padrão brasileiro
+#• 6ª: Mi (E2)
+#• 5ª: Lá (A2)
+#• 4ª: Ré (D3)
+#• 3ª: Sol (G3)
+#• 2ª: Si (B3)
+#• 1ª: Mi (E4)
+
+from music21 import converter, note, layout
+#from music21 import environment
+
+#environment.set('musescoreDirectPNGPath', '/Applications/MuseScore 4.app/Contents/MacOS/mscore')
+#environment.set('musicxmlPath', '/Applications/MuseScore 4.app/Contents/MacOS/mscore')
+
+s = converter.parse('tinynotation: 3/4 c4 d8 f g16 a g f#')
+s.show()
+
+```

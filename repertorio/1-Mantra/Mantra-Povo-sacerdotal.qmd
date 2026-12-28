@@ -1,0 +1,26 @@
+---
+title: "Povo Sacerdotal"
+tom-base: Bb
+tom-sonoro: Bb
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+# Refrão
+```{.chordpro}                   
+[Bb]​   Povo de [Gm]Deus , [Dm]assembleia [Cm]santa
+[Dm]​Povo sacerdo[Cm]tal, [D#]Po--[F]vo   de [Gm]Deus, [D#o]canta ao {F]teu Se[G]nhor!
+```
+
+# Primeira Parte
+```{.chordpro}  
+[Bb]​Nós te cantamos, ó Filho bem a[F]mado do P[Dm]ai
+​Nós te lou[Bb]vamos, Ci[Cm]ência eterna e [D#]Verbo de [D]Deus!
+```

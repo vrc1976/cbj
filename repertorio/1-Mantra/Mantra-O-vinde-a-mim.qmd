@@ -1,0 +1,25 @@
+---
+title: "Ó vinde a mim!"
+tom-base: Am
+tom-sonoro: Am
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[E7]Ó	vinde	a	[Am]mim	os	[A7]que	cho[Dm]rais,
+
+desconso[G7]lados	e	afligidos	pela	[C]dor!
+
+Ó	vinde	a	[Bm7(b5)]mim,      [E7]ó	vinde	a	[Am]mim:
+
+em	mim	te[B7]reis	con[E7]solo	e	compai[Am]xão!
+```

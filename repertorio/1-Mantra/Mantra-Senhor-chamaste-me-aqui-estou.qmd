@@ -1,0 +1,22 @@
+---
+title: "Senhor, chamaste-me, aqui estou!"
+tom-base: F
+tom-sonoro: F
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[F]​Senhor, cha[C]maste-me, a[C#o]qui es[Dm]tou!
+​Cha[Am7]maste-me, aqui es[Bb]tou!
+​Ô, ô, [G]ô!    Ô, ô, [F]ô!
+​Cha[Bb7+]maste-me, a[C7]qui es[F]tou!
+```
