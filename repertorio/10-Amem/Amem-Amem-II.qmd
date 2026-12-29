@@ -1,0 +1,19 @@
+---
+title: "Amém II"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[E]A----[A]a--a--[E]mém.     [C#m]   [F#m]A--a--[B7]a--a--[E]mém
+```

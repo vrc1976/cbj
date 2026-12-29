@@ -1,0 +1,43 @@
+---
+title: "Kyrie Eleison JMJ"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​Senhor, que vi[A]estes salv[G]ar
+
+​Os cora[Bm]ções arrepen[A]di____[F#7]dos
+```
+
+# Refrão
+
+```{.chordpro} 
+​Kyri[D]e  e[G]lei____[D]ei___[A]son
+​E[F#m]le___[F#7]ei__________[Bm]son
+​E__e__[G]lei____[A]son
+
+​Kyri[D]e  e[G]lei____[D]ei___[A]son
+​E[F#m]le___[F#7]ei__________[Bm]son
+​E__e__[G]lei____[A]son
+```
+
+```{.chordpro} 
+​Ó, [Bm]Cristo, que vi[A]estes cham[G]ar
+
+​Os peca[Bm]dores humil[A]had[F#7]os
+
+​Senh[Bm]or, que interce[A]deis por [G]nós
+
+​Junto a Deus [Bm]Pai que nos per[A]do_____[F#7]a
+```

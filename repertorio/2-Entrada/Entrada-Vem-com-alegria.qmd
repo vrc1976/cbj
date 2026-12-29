@@ -1,0 +1,32 @@
+---
+title: "Vem com alegria, Senhor!"
+tom-base: C
+tom-sonoro: C
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+
+
+```{.chordpro}                   
+[C]Vêm com a[G7]---le[C]gria, Senhor,
+Cantando vêm com a[G7]---le[C]gria, Senhor,
+
+[F]Os que caminham pela [C]vida, Senhor,
+Se[Dm]meando a tua [D7]paz e a[G]mor....[G7].... (bis)
+
+---
+
+[C]Vêm trazendo a espe[G7]rança
+Ao [Dm]mundo co[G7]berto de ansie[C]dade,
+Ao mundo que procura e não en[G7]contra
+Ca[Dm]minhos de a[G7]mor e de ami[C]zade.
+```

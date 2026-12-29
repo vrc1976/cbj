@@ -1,0 +1,95 @@
+---
+title: "Nas terras do oriente"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​Nas [E]terras do ori[A]ente
+
+​Sur[F#m]giu dos [B7]céus uma [E]luz
+
+​Que [A]vem brilhar sobre o [E]mundo
+
+​E [B7]para Deus nos con[E]duz
+
+​Que [A]vem brilhar sobre o [E]mundo
+
+​E [B7]para Deus nos con[E]duz
+
+```
+
+# Refrão
+```{.chordpro} 
+​Nas[A]ceu Jesus salva[E]dor
+​Ale[B7]luia, alelu[E]ia!
+​É [A]ele o Cristo Sen[E]hor
+​Ale[B7]luia, alelu[E]ia!
+```
+
+```{.chordpro} 
+​Nas[E]ceu-nos hoje um me[A]nino
+
+​Um [F#m]filho q[B7]ue nos foi [E]dado
+​    A                E
+​É grande e tão pequenino
+​      B7             E   E7
+​Deus forte é ele chamado
+​    A                E
+​É grande e tão pequenino
+​      B7             E
+​Deus forte é ele chamado
+
+​[Refrão]
+
+​    A              E
+​Nasceu Jesus salvador
+​    B7         E  E7
+​Aleluia, aleluia!
+​  A                E
+​É ele o Cristo Senhor
+​    B7         E
+​Aleluia, aleluia!
+
+​( A  B7  E )
+
+​[Terceira Parte]
+
+​    E                 A
+​Cantai com muita alegria
+​      F#m    B7           E
+​Que grande amor Deus nos tem!
+​    A                 E
+​Pequeno, pobre, escondido
+​    B7               E  E7
+​Nasceu por nós em Belém
+​    A                 E
+​Pequeno, pobre, escondido
+​    B7               E
+​Nasceu por nós em Belém
+
+​[Refrão]
+
+​    A              E
+​Nasceu Jesus salvador
+​    B7         E  E7
+​Aleluia, aleluia!
+​  A                E
+​É ele o Cristo Senhor
+​    B7         E
+​Aleluia, aleluia!
+
+​[Final] A  B7  E
+
+
+```

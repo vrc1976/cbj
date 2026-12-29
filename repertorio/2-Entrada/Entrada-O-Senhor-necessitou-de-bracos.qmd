@@ -1,0 +1,50 @@
+---
+title: "O Senhor necessitou de braços"
+tom-base: Bm
+tom-sonoro: Bm
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+
+```{.chordpro}                   
+​O Se[Bm]nhor necessi[F#7]tou de [Bm]braços
+
+​Para aju[B7]dar a ceifar a m[Em]esse
+
+​E eu ouvi seus apelos de a[Bm]mor
+
+​Então respon[F#7]di: aqui es[G]tou! A[F#7]qui es[Bm]tou
+
+---
+
+​Eu [B7]vim para di[Em]zer que eu [F#7]quero te se[Bm]guir
+
+​Eu [G]quero vi[Em]ver com muito a[F#7]mor o que apren[Bm]di
+
+---
+
+​Eu [B7]vim para di[Em]zer que eu [F#7]quero te aju[Bm]dar
+
+​Eu [G]quero assu[Em]mir a tua [F#7]cruz  e carre[Bm]gar
+
+---
+
+​Eu [B7]vim para di[Em]zer que eu [F#7]vou profeti[Bm]zar
+
+​Eu [G]quero ou[Em]vir a tua [F#7]voz e propa[Bm]gar
+
+---
+
+​Eu [B7]vim para di[Em]zer que eu [F#7]vou te acompa[Bm]nhar
+
+​E [G]com meus ir[Em]mãos um mundo [F#7]novo edifi[Bm]car
+```

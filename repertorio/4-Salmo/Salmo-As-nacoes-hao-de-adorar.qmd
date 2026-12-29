@@ -1,7 +1,7 @@
 ---
 title: "Salmo 71 (72) — As nações de toda a terra hão de adorar-vos, ó Senhor!"
-tom-base: F
-tom-sonoro: F
+tom-base: D
+tom-sonoro: D
 filters:
   - ../chords-transpose.lua
 format:
@@ -15,30 +15,29 @@ format:
 
 
 ```{.chordpro}                   
-As na[F]ções de toda a  [C]terra,
-hão de ador[C7]-vos, ó Sen[F]hor!
+As na[D]ções de toda a  [G]terra,
+hão de ador[Bm]-vos, ó Se[A4]nho[A]r!
 
 
-Dai ao [Dm]Rei vossos poderes, Senhor [Gm]Deus
-Vossa jus[C7]tiça ao descendente da rea[F]leza!
-Com jus[F7]tiça ele geverne o vosso [Bb]povo
-Com equi[C7]dade ele julgue os vossos [F]pobres
-
-Nos seus [Dm]dias a justiça flori[Gm]rá
-E grande [C7]paz, até que a Lua perca o [F]brilho!
-De mar a [F7]mar estenderá o seu do[Bb]mínio
-E desde o [C7]rio até os confins de toda a [F]terra!
-
-Os reis de [Dm]társis e das ilhas hão de [Gm]vir
-E ofere[C7]cer-lhes seus presentes e seus [F]dons
-E tam[Dm]bém os reis de seba e de sa[Gm]bá
-Hão de tra[C7]zer-lhe oferendas e tri[F]butos
-Os [F7]reis de toda a terra hão de ado[Bb]rá-lo
-E [C7]todas as nações hão de ser[F]vi-lo
-
-
-Liberta[Dm]rá o indigente que su[Gm]plica
-E o [C7]pobre ao qual ninguém quer aju[F]dar
-Terá [F7]pena do indigente e do infe[Bb]liz
-E a [C7]vida dos humildes salva[F]rá
+Dai ao [G]Rei vossos poderes, Senhor [Bm]Deus
+Vossa jus[G]tiça ao descendente da rea[A4]leza!  [A].   
+Com jus[Em]tiça ele geverne o vosso [Bm]povo
+Com equi[G]dade ele julgue os vossos [A4]pobr[A]es
+----
+Nos seus [G]dias a justiça flori[Bm]rá
+E grande [G]paz, até que a Lua perca o [A4]bri[A]lho!
+De mar a [Em]mar estenderá o seu do[Bm]mínio
+E desde o [G]rio até os confins de toda a [A4]ter[A]ra!
+----
+Os reis de [G]társis e das ilhas hão de [Bm]vir
+E ofere[G]cer-lhes seus presentes e seus [A4]dons.[A]    
+E tam[Em]bém os reis de seba e de sa[Bm]bá
+Hão de tra[G]zer-lhe oferendas e tri[A4]but[A]os
+Os [Em]reis de toda a terra hão de ado[Bm]rá-lo
+E [G]todas as nações hão de ser[A4]vi-lo. [A]     
+----
+Liberta[G]rá o indigente que su[Bm]plica
+E o [G]pobre ao qual ninguém quer aju[A4]dar. [A]   
+Terá [Em]pena do indigente e do infe[Bm]liz
+E a [G]vida dos humildes salva[A4]rá.  [A]    
 ```

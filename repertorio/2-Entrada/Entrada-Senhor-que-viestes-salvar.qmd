@@ -1,0 +1,35 @@
+---
+title: "Senhor que viestes salvar"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​Se[D]nhor que vi[A7]este sal[D]var [D7]...
+​Os cora[G]ções arrepen[A7]di__i[D]dos...[D7]...
+
+---
+
+​Pie[G]da...[A7]de, pie[D]da...[Bm]de, pie[Em]da___de de [D]nós...[D7]
+​Pie[G]da...[A7]de, pie[D]da...[Bm]de, pie[Em]da___de de [D]nós
+
+---
+
+​Ó [D]Cristo que vi[A7]este cha[D]mar
+​Os peca[G]dores humi[A7]lha-a[D]dos...[D7]...
+
+​---
+
+​Se[D]nhor que in[A7]tercedeis [D]por nós
+​Junto [G]a Deus Pai que [A7]nos per[D]do__a...[D7]...
+```

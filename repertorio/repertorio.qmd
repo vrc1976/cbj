@@ -28,6 +28,19 @@ format:
 
 [Eis que veio o Senhor](./2-Entrada/Entrada-Eis-que-veio-o-senhor.qmd)
 
+[O Senhor necessitou de braços](./2-Entrada/Entrada-O-Senhor-necessitou-de-bracos.qmd)
+
+[Senhor, que viestes salvar](./2-Entrada/Entrada-Senhor-que-viestes-salvar.qmd)
+
+[Tu és a glória de Jerusalém](./2-Entrada/Entrada-Tu-es-gloria-de-Jerusalem.qmd)
+
+[Vamos Celebrar](./2-Entrada/Entrada-Vamos-celebrar.qmd)
+
+[Vem com alegria, Senhor!](./2-Entrada/Entrada-Vem-com-alegria.qmd)
+
+## Ato penitencial
+[Kyrie Eleison JMJ](./3-Ato-Penitencial/Ato-Kyrie-eleison-JMJ.qmd)
+
 
 ## Salmo
 
@@ -43,11 +56,20 @@ format:
 
 ## Santo
 
-[Santo,Deus do Universo](./8-Santo/Santo-Santo-Deus-do-universo.qmd)
+[Santo, Deus do Universo](./8-Santo/Santo-Santo-Deus-do-universo.qmd)
 
 ## Cordeiro
 
 [Cordeiro (Shalom)](./9-Cordeiro/Cordeiro-Ronaldo-Leme.qmd)
+
+
+## Amém
+
+[Amém II](./10-Amem/Amem-Amem-II.qmd)
+
+
+[Grande Amém](./10-Amem/Amem-Grande-Amem.qmd)
+
 
 ## Comunhão
 

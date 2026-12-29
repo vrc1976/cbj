@@ -1,0 +1,45 @@
+---
+title: "Vamos celebrar"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​ [D]Todos reu[G9]nidos na casa de [D]Deus
+
+​Com cantos de ale[G9]gria e grande lou[A9]vor
+
+​Vamos cele[G9]brar os feitos do Se[A9]nhor
+
+​E sua bon[G9]dade que nunca tem [D]fim
+
+​ [D]Todos reu[G9]nidos na casa de [D]Deus
+
+​Com cantos de ale[G9]gria e grande lou[A9]vor
+
+​Vamos cele[G9]brar os feitos do Se[A9]nhor
+
+​E sua bon[G9]dade que nunca tem [D]fim
+```
+
+# Refrão
+```{.chordpro}   
+​Vamos cele[D]brar Deus esta a[G9]qui
+​Vamos cele[D]brar Deus esta a[G9]qui
+​No meio de [A9]nós
+
+​​Vamos cele[D]brar Deus esta a[G9]qui
+​Vamos cele[D]brar Deus esta a[G9]qui
+​No meio de [A9]nós
+​Ele está presente a[D]qui
+```

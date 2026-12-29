@@ -1,7 +1,7 @@
 ---
 title: "Eis que veio o Senhor dos senhores"
 tom-base: D
-tom-sonoro: D
+tom-sonoro: C
 filters:
   - ../chords-transpose.lua
 format:

@@ -1,0 +1,21 @@
+---
+title: "Grande Amém"
+tom-base: G
+tom-sonoro: G
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[G]A----[D]mém!     [Em]A----[Bm]mém!
+
+[C]A--[Am]a--[G/D]a---[D7]a---[G]mém!
+```

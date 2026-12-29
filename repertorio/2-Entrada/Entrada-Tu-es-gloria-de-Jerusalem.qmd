@@ -1,0 +1,25 @@
+---
+title: "Tu és glória de Jerusalém"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                     
+[A7]​Tu és a [D]glória de [A7]Jerusa[D]lém/ [D]A---[G]ve,    [D]Ma[A7]ri--[D]a
+
+És a ale[Bm]gria do [E7]povo de [A7]Deus/ [G]Ave, [D]Mari[A7]---[D]a
+
+[A7]Tu és a [D]honra da [A7]humani[D]dade/ [D]A---[G]ve,    [D]Ma[A7]ri--[D]a
+
+És a di[Bm]tosa por [E7]Deus esco[A7]lhida/ [G]Ave, [D]Mari[A7]---[D]a
+```

@@ -10,6 +10,8 @@ format:
 
 Entrada [Eis que veio o Senhor](../repertorio/2-Entrada/Entrada-Eis-que-veio-o-senhor.qmd)
 
+Ato [Kyrie Eleison JMJ](./3-Ato-Penitencial/Ato-Kyrie-eleison-JMJ.qmd)
+
 
 Gloria [Glória oficial](../repertorio/6-Gloria/Gloria-Gloria-oficial.qmd)
 
@@ -20,6 +22,8 @@ Aclamação [Aleluia pois nós vimos sua estrela](../repertorio/5-Aclamacao/Acla
 Santo [Santo Deus do universo](../repertorio/8-Santo/Santo-Santo-Deus-do-universo.qmd)
 
 Cordeiro [Cordeiro (Shalom)](../repertorio/9-Cordeiro/Cordeiro-Ronaldo-Leme.qmd)
+
+Amém [Grande Amém](./10-Amem/Amem-Grande-Amem.qmd)
 
 Comunhão [Vimos sua estrela](../repertorio/11-Comunhao/Comunhao-Vimos-sua-estrela.qmd)
 
