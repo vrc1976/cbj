@@ -1,0 +1,49 @@
+---
+title: "Glória a Deus nas alturas"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[D]Glória a Deus nas al[C]turas
+E [G]paz na terra aos homens por Ele a[D]mados
+Senhor Deus, [C]Rei dos céus, [G]Deus Pai, Todo-Pode[D]roso
+Nós Vos lou[Am]va---[D]mos, Vos bendi[Am]---[D]zemos
+Vos ado[Am]---[D]ramos, Vos glorifi[Am]---[D]camos
+Nós Vos damos [C]graças por [G]Vossa imensa [D]glória
+
+Senhor Jesus [C]Cristo, [G]Filho uni[D]gênito
+Senhor Deus, Cor[C]deiro de Deus, [G]Filho de Deus [D]Pai
+[Am]Vós que tirais o pe[G]cado do mundo
+[C]Tende piedade de [D]nós
+[Am]Vós que tirais o pe[G]cado do mundo
+[C]Acolhei a nossa [D]súplica
+[Am]Vós que estais à di[G]reita do Pai
+[C]Tende piedade de [D]nós
+
+Só Vós sois o [Am]San---[D]to, só Vós o Se[Am]nh---[D]or
+Só Vós o Al[C]tíssimo, Jesus [D]Cristo
+[E7]Com o Espírito [Am]Santo, 
+
+Na glória de Deus [G]Pai
+A---[D]mém!
+
+Na glória de Deus [G]Pai
+A---[D]mém!
+
+Na glória de Deus [G]Pai
+A---[D]mém!
+
+
+
+```

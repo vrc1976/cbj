@@ -1,0 +1,56 @@
+---
+title: "Glória a Deus nos altos dos céus"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[E]​Glória a [F#]Deus nos altos [B]céus[G#m], 
+
+[E]paz na [F#]terra a seus a[B]ma---[B7]dos
+
+[E]​A vós [F#]louvam rei ce[B]les---[G#m]te, 
+
+[E]os que [F#]foram liber[B]tados
+
+
+[G#m]​Deus e pai nós [D#m]vos louvamos, [E]adoramos bendi[B]zemos
+
+[E]​Damos [F#]glória ao vosso [B]no---[G#m]me,
+
+[E]vossos [F#]dons agrade[B]cemos
+
+---
+
+​Senhor nosso Jesus Cristo, unigênito do pai
+
+​Vós, de Deus cordeiro santo, nossas culpas perdoai
+
+---
+
+​Vós, que estais junto do Pai, como nosso intercessor
+
+​Acolhei nossos pedidos, atendei nosso clamor
+
+---
+
+​Vós somente sois o santo, o altíssimo o Senhor
+
+​Com espírito divino de Deus pai no esplendor
+
+---
+
+[E]A--[F#]---[B]---[G#m]mém
+
+[E]A--[F#]---[B]mém
+```

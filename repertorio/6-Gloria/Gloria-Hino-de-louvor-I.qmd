@@ -1,0 +1,39 @@
+---
+title: "Hino de louvor I"
+tom-base: Dm
+tom-sonoro: Dm
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​[Dm]Glória a Deus nas alturas
+E [C]paz na terra aos [A]homens por Ele a[Dm]mados
+
+[Dm]Senhor Deus, Rei dos céus, [C]Deus Pai todo-poderoso
+[F]Nós Vos louvamos, Vos bendizemos, 
+[Gm]Vos adoramos, Vos glorifi[A]camos
+[Bb]Nós Vos damos [Dm]graças por [Gm]Vossa imensa [A7]gló---[Dm]ria.  [A7]     
+
+Se[Dm]nhor Jesus Cristo, filho unigênito, [C]Senhor Deus
+Cordeiro de Deus, [F]filho de Deus [A]Pai
+[Gm]Vós que tirais o pecado do [A]mundo, [Bb]tende piedade de [A]nós
+[Gm]Vós que tirais o pecado do [A]mundo, aco[Bb]lhei a nossa [F]súplica
+[Gm]Vós que estais a direita do [A]Pai, [Bb]tende piedade de [Dm]nós.    [A7]     
+
+Só [Dm]Vós sois o Santo, só Vós o Senhor, só Vós o al[C]tissimo
+Jesus Cristo, [F]com Espírito Santo
+Na [Gm]glória de Deus [A]Pai
+Na [Bb]glória de Deus [Dm]Pai
+Amém, Amém, [C]Amém, Amém
+[Dm]A----[F]----[Gm]--[A]--[Dm]mém
+
+```

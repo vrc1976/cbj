@@ -48,11 +48,20 @@ format:
 
 # Aclamação
 
+[Aclamação ao Evangenho (23 ao 26 DTC)](./5-Aclamacao/Aclamacao-Aclamacao-23-ao-26-DTC.qmd)
+
+
 [Aleluia pois nós vimos sua estrela](./5-Aclamacao/Aclamacao-Aleluia-pois-nos-vimos-sua-estrela.qmd)
 
 # Glória
 
+[Glória a Deus nos altos dos céus](./6-Gloria/Gloria-Gloria-a-Deus-nos-altos-dos-ceus.qmd)
+
+[Glória a Deus nas alturas](./6-Gloria/Gloria-Gloria-a-Deus-nas-alturas.qmd)
+
 [Glória oficial da Liturgia](./6-Gloria/Gloria-Gloria-oficial.qmd)
+
+[Hino de louvor I](./6-Gloria/Gloria-Hino-de-louvor-I.qmd)
 
 ## Santo
 
