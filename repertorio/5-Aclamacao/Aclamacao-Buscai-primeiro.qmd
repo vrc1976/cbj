@@ -1,0 +1,32 @@
+---
+title: "Buscai primeiro"
+tom-base: C
+tom-sonoro: C
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+Int: ([F]Ale--[C]luia, ale[G7]lu--[C]ia)
+
+[C]Buscai pri[G]meiro o [Am]reino de [Em]Deus 
+[F]e a [C]sua jus[G]ti--[G7]ça
+[C]E tudo o [G]mais vos se[Am]rá acrescen[Em]tado
+[F]Ale--[C]luia, ale[G7]lu--[C]ia
+
+Não só de pão o homem viverá, mas de toda palavra
+Que procede da boca de Deus
+Aleluia, aleluia
+
+Se vos perseguem por causa de mim, não esqueçais o porque
+Não é o servo maior que o Senhor
+Aleluia, aleluia
+```

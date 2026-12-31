@@ -1,0 +1,37 @@
+---
+title: "Bendito seja Deus Pai"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[D]​Bendito seja [F#]Deus [Bm]Pai
+[Em]Do uni[A7]verso cria[Bm]dor
+[A7]Pelo [D]pão que nós rece[F#]be--[Bm]mos
+[Em]Foi de [A7]graça e com a[D]mor
+
+[G]O homem que tra[F#m]ba--[Bm]lha
+[Em]Faz a [A7]terra produ[D]zir
+[G]O tra[A7]balho multi[D]plica os [Bm]dons
+[Em]Que nós [A7]vamos repar[D]tir
+
+Bendito seja Deus Pai
+Do universo o criador
+Pelo vinho que nós recebemos
+Foi de graça e com amor
+
+E nós participamos
+Da construção do mundo novo
+Com Deus, que jamais despreza
+Nossa imensa pequenez
+```

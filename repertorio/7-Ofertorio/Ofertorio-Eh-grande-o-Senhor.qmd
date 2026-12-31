@@ -1,0 +1,39 @@
+---
+title: "É grande o Senhor"
+tom-base: C
+tom-sonoro: C
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​É [C]grande o Se[G7]nhor, é o nosso [Am]Deus
+A[E7]tento aos cora[F]ções, bus[Dm]cou em [D7]Naza--[G]ré
+Dentre os hu[C]mildes, Maria foi e[F]leita
+Vinde [C]todos cele[G7]brar tamanha [C]fé
+
+[F]Fez ...[F#o]...em mim grandes [C]coisas
+[A7]De um jeito bem [Dm]novo
+[G]Que acolhe, que in[Co]te---[C]gra
+[F]Fez...[F#o]...visita ao seu [C]povo
+[A]Falou e cum[Dm]priu
+A mi[G7]nh'alma se a[C]legra
+
+Fiel, compassivo é o nosso Deus
+Atento a toda dor, conosco vem morar
+Dispensa orgulho e poder, nutre os famintos
+Vinde, pois, toda esperança celebrar
+
+Coragem que anima é o nosso Deus
+Atento ao novo Reino, ouviu nosso clamor
+Trouxe o perdão, reanimou os humilhados
+Vinde todos celebrar seu grande amor
+```

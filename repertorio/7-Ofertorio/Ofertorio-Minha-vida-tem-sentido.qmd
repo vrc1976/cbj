@@ -1,0 +1,49 @@
+---
+title: "Minha vida tem sentido"
+tom-base: D
+tom-sonoro: D
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+​[A7]Minha [D]vida [A7]tem sen[D]ti--[Bm]do, cada [G7+]vez que eu [A7]venho a[D]qui
+E Te [D]faço o [A7]meu pe[D]dido de não [G7+]me esque[A7]cer de [D]Ti...[A7]
+
+---
+
+Meu a[D]mor é [Bm]como este [Em]pão,...[A7]... que era [D]trigo
+[Bm]...Que alguém plan[Em]tou, ..[A7]..depois co[D]lheu..[A7]...
+
+---
+
+E de[D]pois tor[Bm]nou-se salva[Em]ção, [A7]....e deu mais [D]vida
+[Bm]....E alimen[Em]tou ...[A7]...o povo [D]meu...[A7]...
+
+---
+
+Eu Te ofe[D]reço [Bm]vinho e [Em]pão
+Eu Te ofe[Q]reço [A7]meu a[D]mor
+Eu Te ofe[D]reço [Bm]vinho e [Em]pão
+Eu Te ofe[Q]reço [A7]meu a[D]mor
+
+---
+
+Minha vida tem sentido, cada vez que eu venho aqui
+E Te faço o meu pedido de não me esquecer de Ti
+
+---
+
+Meu amor é como este vinho, que era fruto
+Que alguém plantou, depois colheu
+E depois encheu-se de carinho
+E deu mais vida, e saciou o povo meu
+```

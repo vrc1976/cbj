@@ -1,0 +1,27 @@
+---
+title: "Aleluia! Maria é elevada ao céu!"
+tom-base: G
+tom-sonoro: G
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[G]Ale--[C]luia, [D7]ale--[G]luia, 
+
+[Em]ale--[Am]luia, ale[G]lu--[D7]--[G]ia!
+
+Maria é elevada ao [Em]céu, a[Am]legram-se os [D7]coros dos [G]anjos.
+
+[G]Ale--[C]luia, [D7]ale--[G]luia, 
+
+[Em]ale--[Am]luia, ale[G]lu--[D7]--[G]ia!
+```

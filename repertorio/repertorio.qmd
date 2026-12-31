@@ -50,8 +50,17 @@ format:
 
 [Aclamação ao Evangenho (23 ao 26 DTC)](./5-Aclamacao/Aclamacao-Aclamacao-23-ao-26-DTC.qmd)
 
+[Aleluia! Maria é elevada ao céu!](./5-Aclamacao/Aclamacao-Maria-eh-elevada.qmd)
 
 [Aleluia pois nós vimos sua estrela](./5-Aclamacao/Aclamacao-Aleluia-pois-nos-vimos-sua-estrela.qmd)
+
+[Aleluia, quando estamos unidos](./5-Aclamacao/Aclamacao-Aleluia-quando-estamos-unidos.qmd)
+
+[Anunciamos Senhor](./5-Aclamacao/Aclamacao-Anunciamos-Senhor.qmd)
+
+[Buscai primeiro](./5-Aclamacao/Aclamacao-Buscai-primeiro.qmd)
+
+[Minha alma abrirei](./5-Aclamacao/Aclamacao-Minha-alama-abrirei.qmd)
 
 # Glória
 
@@ -62,6 +71,14 @@ format:
 [Glória oficial da Liturgia](./6-Gloria/Gloria-Gloria-oficial.qmd)
 
 [Hino de louvor I](./6-Gloria/Gloria-Hino-de-louvor-I.qmd)
+
+## Ofertório
+
+[Bendito seja Deus Pai](./7-Ofertorio/Ofertorio-Bendido-seja-Deus-pai.qmd)
+
+[É grande o Senhor](./7-Ofertorio/Ofertorio-Eh-grande-o-Senhor.qmd)
+
+[Minha vida tem sentido](./7-Ofertorio/Ofertorio-Minha-vida-tem-sentido.qmd)
 
 ## Santo
 

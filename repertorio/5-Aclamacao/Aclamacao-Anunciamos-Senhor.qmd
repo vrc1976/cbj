@@ -1,0 +1,23 @@
+---
+title: "Anunciamos, Senhor"
+tom-base: A
+tom-sonoro: A
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[A]--Anunciamos Se[Bm7]nhor a vossa [A]morte
+
+e procla[Em]mamos a [A7]vossa ressurrei[D]ção
+
+[E]Vinde Senhor Je[A]sus
+```

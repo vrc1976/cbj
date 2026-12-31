@@ -1,0 +1,37 @@
+---
+title: "Aleluia,, quando estamos unidos"
+tom-base: E
+tom-sonoro: E
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[E]Ale--[B7]luia, [C#m]ale--[G#m]luia, [A]ale--[E]lu--[B7]ia
+
+[E]Ale--[B7]luia, [C#m]ale--[G#m]luia, [A]ale--[E]lu--[B7]ia
+
+[F#m]Quando estamos u[G#m]nidos
+[C#m]--Estás entre [G#m]nós
+[C#m]E nos fala[F#m]rás [A]da tua [B]vi--[B7]da
+
+[E]Ale--[B7]luia, [C#m]ale--[G#m]luia, [A]ale--[E]lu--[B7]ia
+
+[E]Ale--[B7]luia, [C#m]ale--[G#m]luia, [A]ale--[E]lu--[B7]ia
+
+[F#m]Este nosso [G#m]mundo
+[C#m]--Sentido te[G#m]rá
+[C#m]Se tua pa[F#m]la--[A]vra reno[B]var...[B7]
+
+[E]Ale--[B7]luia, [C#m]ale--[G#m]luia, [A]ale--[E]lu--[B7]ia
+
+[E]Ale--[B7]luia, [C#m]ale--[G#m]luia, [A]ale--[E]lu--[B7]ia
+```

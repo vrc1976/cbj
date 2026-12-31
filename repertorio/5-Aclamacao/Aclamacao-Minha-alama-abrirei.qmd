@@ -1,0 +1,27 @@
+---
+title: "Aleluia a minh'alma abrirei"
+tom-base: C
+tom-sonoro: C
+filters:
+  - ../chords-transpose.lua
+format:
+  html:
+    css:
+      - ../cifras-transpose.css
+    toc: false
+---
+
+[Voltar](../../missa/missa-atual.qmd)
+
+
+```{.chordpro}                   
+[C]Ale--[Em]luia, [F]ale--[C]luia
+[F]A minh'alma [Dm]abri--[G]rei
+[C]Ale--[Em]luia, [F]ale--[C]luia
+[F]Cristo [G]é meu [C]Rei!...[A7]....
+
+[D]Ale--[F#m]luia, [G]ale--[D]luia
+[G]A minh'alma [Em]abri--[A]rei
+[D]Ale--[F#m]luia, [G]ale--[D]luia
+[G]Cristo [A]é meu [D]Rei!
+```
